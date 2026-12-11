@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hardware-assistant"
+version = "0.1.0"
+description = "Local-first Linux hardware Q&A assistant with safe, allow-listed tool calling"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hw-ask = "hardware_assistant.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
